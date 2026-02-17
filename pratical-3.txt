@@ -1,0 +1,36 @@
+<html>
+<title>Practical NO.3</title>
+<head>
+<body bgcolor = "purple teal">
+<marquee style="font-size: 40px;">UFC.com</marquee>
+<h1><b><u>///TEXAS SHOWDOWN </u></b></h1>
+<img src = "C:\Users\PC\OneDrive\Documents\logo2.png"
+height = "70px" width = "70px"
+style = "position:absolute; top:60;
+left:420;">
+<h2><b>**Ultimate Fighting Championship**</ul></b></h2>
+<ol>
+<li>Sean Strickland VS Anthony Hernandez</li>
+<li>Geoff Neal VS Uros Medic</li>
+<li>Dan Ige VS Melquizael Costa</li>
+<li>Serghei Spivac VS Ante Delija</li>
+<li>Jacobe Smith VS Josiah Harrell</li>
+</ol>
+<h2>Sean Strickland VS Israel Adesanya| FULL FIGHT| UFC Houston:<h3>
+<a href="https://youtu.be/yOuTpiocY3w?si=kX7KDf0uauC553WQ">Click here for more information</a>
+<img src = "C:\Users\PC\OneDrive\Documents\UFC3.jpeg"
+height = "190px" width = "300px"
+style = "position:absolute; bottom:20;
+right:350;">
+
+<h2><b>TOP STORIES<b></h2>
+<li>DANA WHITE TALKS GIVING<br'>
+ OPPORTUNITIES TO FIGHTER,ADDRESSES <br>
+ZUFFA BOXING CRITCSM FROM BOXING ESTABLISHMENT</li>
+<li>FIGTH BY FIGHT PREVIEW I UFC HOUSTON</li>
+<li>JACOBE SMITH L BUILDING TOWARD GREATNESS</li>
+<li>ANTHONY HERNANDEZ IS ENJOYING THE RIDE</li>
+<li>UPDATES TO UFC HOUSETON<li>
+</body>
+</head>
+</html>
